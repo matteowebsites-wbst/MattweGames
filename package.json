@@ -1,0 +1,21 @@
+{
+  "name": "matthew-games-netlify",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "vite build",
+    "dev": "npm run build && node scripts/dev.mjs",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "qrcode-generator": "1.4.4",
+    "ws": "8.23.1"
+  },
+  "devDependencies": {
+    "vite": "^8.4.4"
+  }
+}
